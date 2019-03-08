@@ -1,1 +1,4 @@
-<pre><h3>Created by: MartiniDesigns</h3></pre>
+## MartiniDesignz
+#### Contact info:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Email:** marti2rj@mail.uc.edu
+
